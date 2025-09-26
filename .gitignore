@@ -1,0 +1,12 @@
+# Ignore environment files
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Vector store or other large data
+vector store/
